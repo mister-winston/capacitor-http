@@ -60,8 +60,8 @@ importers:
         specifier: ^5.0.1
         version: 5.0.1
       '@capacitor-community/http':
-        specifier: file:..
-        version: 'file:'
+        specifier: link:..
+        version: link:..
       '@capacitor/android':
         specifier: ^7.0.0
         version: 7.1.0(@capacitor/core@7.1.0)
@@ -85,8 +85,8 @@ importers:
         specifier: ^5.0.1
         version: 5.0.1
       '@capacitor-community/http':
-        specifier: file:../..
-        version: 'file:'
+        specifier: link:../..
+        version: link:../..
       chokidar:
         specifier: ~3.5.2
         version: 3.5.3
@@ -215,9 +215,6 @@ packages:
   '@capacitor-community/electron@5.0.1':
     resolution:
       { integrity: sha512-4/x12ycTq0Kq8JIn/BmIBdFVP5Cqw8iA6SU6YfFjmONfjW3OELwsB3zwLxOwAjLxnjyCMOBHl4ci9E5jLgZgAQ== }
-
-  '@capacitor-community/http@file:':
-    resolution: { directory: '', type: directory }
 
   '@capacitor/android@7.1.0':
     resolution:
@@ -4243,16 +4240,6 @@ snapshots:
       ora: 5.4.1
     transitivePeerDependencies:
       - supports-color
-
-  '@capacitor-community/http@file:':
-    dependencies:
-      '@capacitor/android': 7.1.0(@capacitor/core@7.1.0)
-      '@capacitor/core': 7.1.0
-      '@capacitor/filesystem': 7.0.0(@capacitor/core@7.1.0)
-      '@capacitor/ios': 7.1.0(@capacitor/core@7.1.0)
-      node-fetch: 2.7.0
-    transitivePeerDependencies:
-      - encoding
 
   '@capacitor/android@7.1.0(@capacitor/core@7.1.0)':
     dependencies:
